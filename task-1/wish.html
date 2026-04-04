@@ -38,10 +38,9 @@
                 });
             };
 
-            const lines = data.map((article) => {
+         const lines = data.map((article) => {
                 return `Article "${article.title}" (Page ID ${article.page_id}) was created at ${convertDate(article.creation_date)}.`;
             });
-
             document.getElementById("results").innerText = lines.join("\n");
         </script>
         <script>
